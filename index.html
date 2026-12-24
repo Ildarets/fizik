@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f5ee" />
+    <meta name="description" content="Физика 7 класса: интерактивные миссии, формулы и практикумы." />
+    <title>Импульс — физика 7 класса</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand" data-route="home" aria-label="На главную">
+          <span class="brand-mark">μ</span>
+          <span>
+            <strong>Импульс</strong>
+            <small>физика 7 класса</small>
+          </span>
+        </button>
+        <div class="topbar-actions">
+          <div class="xp-chip" title="Ваш опыт"><span>✦</span><b id="xp-total">0</b> XP</div>
+          <button class="icon-button" id="reset-progress" title="Сбросить прогресс" aria-label="Сбросить прогресс">↺</button>
+        </div>
+      </header>
+
+      <main id="app" class="page"></main>
+
+      <nav class="bottom-nav" aria-label="Основная навигация">
+        <button class="nav-item active" data-route="home"><span>⌂</span><small>Карта</small></button>
+        <button class="nav-item" data-route="formula"><span>∑</span><small>Формулы</small></button>
+        <button class="nav-item" data-route="practice"><span>⚗</span><small>Практикум</small></button>
+        <button class="nav-item" data-route="profile"><span>◉</span><small>Профиль</small></button>
+      </nav>
+    </div>
+    <script src="tasks.js"></script>
+    <script src="visualizations.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
